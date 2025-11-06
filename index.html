@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cyberdash</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Main Menu -->
+  <div id="menu">
+    <h1 id="title">CYBERDASH</h1>
+    <div id="subtitle">Top-Down Shooter</div>
+
+    <div id="buttons">
+      <button id="playBtn">▶ Play</button>
+      <button id="howBtn">❔ How to Play</button>
+      <button id="quitBtn">✖ Quit</button>
+    </div>
+
+    <div id="howTo" class="hidden">
+      <h2>How to Play</h2>
+      <p>
+        Move with <b>WASD</b><br>
+        Aim with your <b>Mouse</b><br>
+        Shoot with <b>Left Click</b><br>
+        Survive as long as possible!
+      </p>
+      <button id="backBtn">⬅ Back</button>
+    </div>
+  </div>
+
+  <!-- Game Canvas -->
+  <canvas id="gameCanvas" class="hidden" width="960" height="600"></canvas>
+
+  <!-- Hamburger Menu Button -->
+  <button id="menuBtn" class="hidden">☰</button>
+
+  <script src="game.js"></script>
+</body>
+</html>
